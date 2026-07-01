@@ -1,0 +1,47 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 380ms var(--ease);
+}
+
+.loader--hide {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loader__content {
+  width: 220px;
+  text-align: center;
+}
+
+.loader__brand {
+  font-size: 16px;
+  color: var(--accent);
+  margin-bottom: 18px;
+  letter-spacing: 0.02em;
+}
+
+.loader__bar-track {
+  height: 3px;
+  width: 100%;
+  background: var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.loader__bar-fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 120ms linear;
+}
+
+.loader__pct {
+  font-size: 12px;
+  color: var(--muted);
+}

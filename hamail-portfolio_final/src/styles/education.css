@@ -1,0 +1,107 @@
+.education__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+}
+
+.education__main,
+.education__achievements {
+  padding: 28px;
+}
+
+.education__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.education__icon--amber {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.education__degree {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.education__university {
+  font-size: 15px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.education__meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+
+.education__cgpa {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.education__courses-label {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-bottom: 10px;
+  letter-spacing: 0.03em;
+}
+
+.education__courses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.education__achievements-title {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-bottom: 16px;
+  letter-spacing: 0.03em;
+}
+
+.education__achievements ul {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.education__achievements li {
+  font-size: 14px;
+  color: var(--ink-soft);
+  padding-left: 16px;
+  position: relative;
+}
+
+.education__achievements li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--amber);
+}
+
+@media (max-width: 900px) {
+  .education__grid {
+    grid-template-columns: 1fr;
+  }
+}
